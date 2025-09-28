@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BEST WAY MARKETING LLC</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #FFD700;
+      color: #000;
+    }
+
+    nav {
+      position: fixed;
+      width: 100%;
+      background-color: #FFC300;
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 1000;
+    }
+
+    nav .logo {
+      font-size: 32px;
+      font-weight: bold;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 30px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: black;
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    section {
+      height: 100vh;
+      padding: 100px 60px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    h1, h2, h3, p {
+      font-size: 2rem;
+      line-height: 1.6;
+    }
+
+    .main {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .main img {
+      max-width: 45%;
+      height: auto;
+      border-radius: 10px;
+    }
+
+    .services, .advantages, .process {
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+    }
+
+    .service-item, .advantage-item, .process-step {
+      background-color: #FFF176;
+      padding: 30px;
+      border-radius: 10px;
+      font-size: 1.5rem;
+    }
+
+    .contact-form, .contact-info {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    footer {
+      padding: 40px 60px;
+      font-size: 1.8rem;
+    }
+
+    @media (max-width: 768px) {
+      .main {
+        flex-direction: column;
+      }
+
+      .main img {
+        margin-top: 20px;
+        max-width: 100%;
+      }
+
+      nav {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+      }
+
+      nav ul {
+        flex-direction: column;
+        gap: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <div class="logo">BEST WAY</div>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">Who We Are</a></li>
+      <li><a href="#services">What We Do</a></li>
+      <li><a href="#benefits">Why Us</a></li>
+      <li><a href="#process">Our Approach</a></li>
+      <li><a href="#form">Reach Out</a></li>
+      <li><a href="#contact">Get in Touch</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="main">
+    <div>
+      <h1>BEST WAY MARKETING LLC</h1>
+      <p>We help businesses dominate online through strategic marketing, intelligent SEO, and eye-catching design. Our consulting solutions are tailored to drive growth, not just traffic.</p>
+    </div>
+    <img src="https://media.istockphoto.com/id/2163446076/photo/top-view-of-smart-business-team-write-graphic-logo-on-meeting-table-symposium.webp?a=1&b=1&s=612x612&w=0&k=20&c=X2ghlTZFhO5mXgV1CZYLob6nfLwOo_kK6eqgXAoR534=" alt="Marketing Image">
+  </section>
+
+  <!-- About Us -->
+  <section id="about">
+    <h2>Who We Are</h2>
+    <p>At BEST WAY MARKETING LLC, we are a team of strategists, creatives, and technical experts committed to helping American businesses grow. From startups to established companies, we provide tailored marketing strategies that actually convert. Our approach is hands-on, transparent, and focused on delivering measurable success.</p>
+  </section>
+
+  <!-- Services -->
+  <section id="services">
+    <h2>What We Do</h2>
+    <div class="services">
+      <div class="service-item">
+        <strong>SEO Optimization</strong><br>
+        We boost your online visibility with keyword strategies, on-page optimization, and authoritative backlinks. Our goal: top Google rankings that drive real leads.
+      </div>
+      <div class="service-item">
+        <strong>Brand & Web Design</strong><br>
+        Your brand is more than a logo. We create modern, mobile-first designs that capture attention and tell your story visually across platforms.
+      </div>
+      <div class="service-item">
+        <strong>Marketing Consulting</strong><br>
+        We analyze, strategize, and execute. Whether it's a product launch or digital transformation, we guide your business toward smarter decisions and better ROI.
+      </div>
+    </div>
+  </section>
+
+  <!-- Benefits -->
+  <section id="benefits">
+    <h2>Why Choose BEST WAY</h2>
+    <div class="advantages">
+      <div class="advantage-item">
+        <strong>Results-Driven Approach</strong><br>
+        We don't do fluff. Everything we create is designed to generate clicks, calls, and conversions.
+      </div>
+      <div class="advantage-item">
+        <strong>Custom Solutions</strong><br>
+        Every client is different. We build personalized strategies, not one-size-fits-all packages.
+      </div>
+      <div class="advantage-item">
+        <strong>Transparent Communication</strong><br>
+        No jargon, no guesswork. You'll always know what we're doing, why, and how it's working.
+      </div>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section id="process">
+    <h2>Our Proven Process</h2>
+    <div class="process">
+      <div class="process-step">
+        <strong>Step 1: Discovery</strong><br>
+        We learn your goals, challenges, and market to build a deep understanding of your business.
+      </div>
+      <div class="process-step">
+        <strong>Step 2: Strategy</strong><br>
+        Based on data and insights, we craft a custom marketing plan aligned with your objectives.
+      </div>
+      <div class="process-step">
+        <strong>Step 3: Execution & Optimization</strong><br>
+        We implement the plan, measure performance, and continuously refine for maximum results.
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Form Text -->
+  <section id="form">
+    <h2>Let’s Work Together</h2>
+    <p>Ready to elevate your brand? Tell us about your goals and we'll help you get there. Fill out the form below and our team will be in touch within 24 hours.</p>
+    <p>We're excited to be a part of your journey to marketing success.</p>
+  </section>
+
+  <!-- Contact Info -->
+  <section id="contact" class="contact-info">
+    <h2>Get in Touch</h2>
+    <p>Email us anytime at <strong>hello@bestway.marketing</strong> and let’s start building your growth roadmap today. We're here to listen, strategize, and make things happen.</p>
+    <p>Address: 2254 W Main St, Mesa, AZ 85201, United States</p>
+  </section>
+
+</body>
+</html>
